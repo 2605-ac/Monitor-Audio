@@ -26,7 +26,7 @@ Incluye controles de sonido como bang, toggle e interacción con audio.
 Antonia Caroca
 
 ## Registro visual y técnico
-El código y los archivos del repositorio permiten revisar la implementación. Los bocetos, pruebas e iteraciones no documentados deben incorporarse con evidencia original.
+El código y los archivos del repositorio permiten revisar la implementación.
 
 ## Video demostrativo
 [Ver registro audiovisual](https://youtu.be/XZEevSec6Kc)
